@@ -1,0 +1,76 @@
+======================================================================
+CipherClear Verification Log
+Generated UTC: 2026-12-27T07:04:22Z
+Foundry: forge Version: 1.10.1
+Commit SHA: 7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378
+Build Timestamp: 2026-11-26T19:03:37.081103000Z (1795719817)
+Build Profile: build
+Node: v25.0.0
+======================================================================
+
+>>> 1. LOCAL FHEVM FOUNDRY TEST SUITE (@fhevm/forge v0.14.1, 64 fuzz runs)
+No files changed, compilation skipped
+
+Ran 9 tests for test/CipherStableVault.t.sol:CipherStableVaultTest
+[PASS] testFuzz_confidentialTransfer_conservationOfSupply(uint32,uint32) (runs: 64, μ: 587678, ~: 587349)
+Logs:
+  Bound result 100000
+  Bound result 200000
+
+[PASS] test_confidentialTransfer_branchlessInsufficientBalanceNoRevert() (gas: 580440)
+[PASS] test_confidentialTransfer_selfTransferPreservesBalance() (gas: 405885)
+[PASS] test_confidentialTransfer_success() (gas: 580409)
+[PASS] test_operatorLifecycle_expiryAndUnauthorizedReverts() (gas: 385562)
+[PASS] test_privacyACL_unauthorizedThirdPartyCannotDecryptBalance() (gas: 290846)
+[PASS] test_selectiveAuditAccess_grantsAuditorDecryptionOnly() (gas: 363913)
+[PASS] test_wrapAndUserPrivateDecrypt() (gas: 282534)
+[PASS] test_wrapValidation_zeroAmountReverts() (gas: 32108)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 1.10s (1.18s CPU time)
+
+Ran 13 tests for test/CipherClearAuction.t.sol:CipherClearAuctionTest
+[PASS] testFuzz_uniformClearing_conservationAndNoOverAllocation(uint8,uint16,uint8,uint16,uint8) (runs: 64, μ: 9002191, ~: 9002355)
+Logs:
+  Bound result 2
+  Bound result 3
+  Bound result 43
+  Bound result 0
+  Bound result 4
+
+[PASS] test_betweenTickBids_safeAllocationWithoutOverAllocation() (gas: 7873155)
+[PASS] test_branchlessInsolvency_unfundedBidMaskedToZeroWithoutRevert() (gas: 7873153)
+[PASS] test_branchlessInvalidParams_priceAboveMaxTickMaskedToZero() (gas: 7873177)
+[PASS] test_emptyAuction_clearsCleanlyWithZeroFills() (gas: 2757985)
+[PASS] test_fullClearing_uniformPriceStrictPriorityAndConservation() (gas: 14936122)
+[PASS] test_hcuDepthBoundedBatching_scalesCleanlyAcrossEightBidders() (gas: 26163818)
+[PASS] test_hiddenReservePrice_blocksBelowReserveBids() (gas: 8604772)
+[PASS] test_lifecycleGuards_revertsOnInvalidActions() (gas: 6024179)
+[PASS] test_privacyACL_losingBidAndWinningSurplusNeverExposed() (gas: 7959782)
+[PASS] test_selectiveComplianceAudit_bidderAndIssuerCanGrantAuditorAccess() (gas: 8239644)
+[PASS] test_undersubscribedAuction_clearsAtMaxVolumeAboveReserve() (gas: 10478720)
+[PASS] test_undersubscribedSingleHighBid_maximizesIssuerRevenue() (gas: 5397333)
+Suite result: ok. 13 passed; 0 failed; 0 skipped; finished in 6.54s (8.02s CPU time)
+
+Ran 2 test suites in 6.54s (7.64s CPU time): 22 tests passed, 0 failed, 0 skipped (22 total tests)
+
+>>> 2. LIVE BNB SMART CHAIN TESTNET FORK TESTS (chainId 97, Zama Protocol ID 10001)
+Compiling 1 files with Solc 0.8.27
+Solc 0.8.27 finished in 1.24s
+Compiler run successful!
+
+Ran 2 tests for test/BscTestnetFork.t.sol:BscTestnetForkTest
+[PASS] test_bscTestnetFork_deployCipherClearBoundToLiveZamaUsdcAndProtocolId() (gas: 4478157)
+[PASS] test_bscTestnetFork_verifyLiveZamaProtocolStack() (gas: 23842)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 5.45s (4.10s CPU time)
+
+Ran 1 test suite in 5.45s (5.45s CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
+
+>>> 3. JS CLEARING PARITY, ZERO-CDN AUDIT & LIVE BSC TESTNET RPC VERIFIER
+  [PASS] Full uniform-price clearing with strict in-the-money priority + losing bid refund
+  [PASS] Hidden reserve price blocks all bids below reserve with 100% refund
+  [PASS] Undersubscribed single high bid clears at highest revenue-maximizing tick
+  [PASS] Branchless insolvency masks unfunded whale bid without distorting clearing price
+  [PASS] Zero-CDN audit of docs/index.html (no external scripts, stylesheets, or font CDNs)
+    [LIVE BSC TESTNET] chainId=97 block=150875361 — all 6 Zama contracts verified
+  [PASS] Live read-only BSC Testnet (chainId 97) RPC verification of all 6 Zama Protocol v0.14 contracts
+
+CipherClear JS/RPC Verifier: 6/6 passed.

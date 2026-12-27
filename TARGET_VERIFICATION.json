@@ -1,0 +1,235 @@
+{
+  "hackathon": {
+    "name": "BNB Privacy Hackathon",
+    "platform": "HackQuest",
+    "url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+    "hackathonId": "84351643-c453-409b-a5f6-3fcc035cfaa8",
+    "totalPrizePoolUSD": 65000,
+    "participantsObserved": 1113,
+    "submissionOpenUTC": "2026-12-15T12:00:00.000Z",
+    "submissionCloseUTC": "2027-01-15T23:59:00.000Z",
+    "rewardTimeUTC": "2027-01-22T23:59:00.000Z",
+    "verifiedAtUTC": "2026-12-27T06:40:00.000Z",
+    "requiredFourLinks": [
+      "Project codebase",
+      "App website",
+      "X post introducing the product",
+      "Video pitch"
+    ],
+    "excludedTracksAlreadyBuilt": [
+      {
+        "id": 2726,
+        "name": "Nym — Network Privacy for Wallets, Apps and Agents",
+        "reason": "Excluded per sprint brief (VeilBNB already submitted)"
+      },
+      {
+        "id": 2722,
+        "name": "NEAR Intents — Confidential Intents",
+        "reason": "Excluded per sprint brief (CloakIntent already built)"
+      }
+    ]
+  },
+  "remainingSevenTracks": [
+    {
+      "id": 2723,
+      "order": 2,
+      "name": "Zama — Confidential Onchain Finance",
+      "rewardName": "Zama — 10,000 cUSDT for Confidential Onchain Finance",
+      "prizePoolUSD": 10000,
+      "payoutCurrency": "cUSDT (USD-equivalent $10,000)",
+      "prizeSplit": "Up to 5 winners: 3,500 / 2,500 / 2,000 / 1,000 / 1,000 cUSDT",
+      "judgingCriteria": [
+        "Use case — Show what becomes possible when financial data stays confidential.",
+        "Confidentiality design — Explain what stays encrypted and who can decrypt it.",
+        "Functionality — Demonstrate the full application on BNB Smart Chain testnet.",
+        "User experience — Make encrypted state straightforward to use.",
+        "Mainnet readiness — Show clean, tested, documented code and a clear path to production."
+      ],
+      "technicalRequirements": [
+        "Build a confidential onchain finance app with Zama Protocol (FHEVM v0.14) on BNB Smart Chain testnet (chainId 97).",
+        "Compute directly on encrypted data using Fully Homomorphic Encryption (FHE).",
+        "Provide smart contract + frontend code, clear documentation, 3-minute pitch video, and X thread/article.",
+        "Coordinator deploys to BSC Testnet using free faucet tBNB before HackQuest submission."
+      ],
+      "liveBscTestnetVerification": {
+        "rpcUrl": "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
+        "chainId": 97,
+        "verifiedContracts": {
+          "acl": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+          "fhevmExecutor": "0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08",
+          "inputVerifier": "0xDd378841F0125656b97818d9d371e1027Df4c424",
+          "kmsVerifier": "0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+          "protocolConfig": "0xC320dd3d4e15D8E4c20dff42fE09Aa936A88b3ED",
+          "confidentialTokenRegistry": "0x84c5B9669b1BA109D31096c64AFEF1473Ac4Db43",
+          "cUSDCMock": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+          "USDCMock": "0xf468c93b4f9c5fc72698d0674b7c5c61ced124dc"
+        }
+      },
+      "macOsArm64ZeroSpendFeasibility": {
+        "feasible": true,
+        "score": 10,
+        "toolchainAvailable": "Foundry v1.10.1 (forge/anvil/cast) installed locally; @fhevm/solidity v0.14.9 + @fhevm/forge v0.14.1 run full FHEVM encrypted arithmetic, input proofs, ACL checks, and BSC Testnet forks locally at $0 spend."
+      },
+      "evRank": 1,
+      "selected": true,
+      "selectionRationale": "Tied for #1 largest cash pool ($10,000 cUSDT) AND uniquely pays up to 5 winners (highest EV & win probability). Full official Zama FHEVM v0.14 Foundry protocol stack (@fhevm/solidity + @fhevm/forge) runs natively on macOS arm64 at $0 spend with real live BSC Testnet fork & read-only RPC verification."
+    },
+    {
+      "id": 2724,
+      "order": 3,
+      "name": "Shielded Labs × NoirWallet — Bringing ZEC to BNB Chain",
+      "rewardName": "Shielded Labs × NoirWallet — Bringing ZEC to BNB Chain",
+      "prizePoolUSD": 10000,
+      "payoutCurrency": "USD",
+      "prizeSplit": "Allocation pending",
+      "judgingCriteria": [
+        "Functionality — Demonstrate a complete, verifiable ZEC-related flow.",
+        "ZEC adoption — Show how the integration expands practical utility of ZEC.",
+        "BNB Chain value — Explain assets, liquidity, users or practical application value brought to BNB Chain.",
+        "User experience — Make the flow easy and secure to complete.",
+        "Adoption potential — Explain who would use the product and why it could last."
+      ],
+      "technicalRequirements": [
+        "Build a practical ZEC integration for BNB Chain (payments, swaps, lending, wallet funding).",
+        "Native ZEC and NoirWallet Zcash Wallet Adapter encouraged.",
+        "Requires verifiable evidence of the ZEC flow, such as transaction hashes where appropriate."
+      ],
+      "macOsArm64ZeroSpendFeasibility": {
+        "feasible": false,
+        "score": 5,
+        "toolchainAvailable": "Requires live ZEC shielded/cross-chain transaction hashes and Zcash wallet adapter flow; harder to produce verifiable onchain ZEC tx hashes under strict zero-spend / zero-external-write constraints."
+      },
+      "evRank": 3,
+      "selected": false
+    },
+    {
+      "id": 2725,
+      "order": 4,
+      "name": "AnomaPay — Onchain Privacy Made Easy",
+      "rewardName": "AnomaPay — Onchain Privacy Made Easy",
+      "prizePoolUSD": 10000,
+      "payoutCurrency": "USD",
+      "prizeSplit": "Allocation pending",
+      "judgingCriteria": [
+        "AnomaPay integration or use — Show how the entry puts AnomaPay to use or helps users adopt it.",
+        "Real user value — Identify audience and demonstrate delivered value.",
+        "Ease of use — Show how the experience makes privacy easier to use or understand.",
+        "Quality of the result — Coherent, practical result; technical depth is a plus."
+      ],
+      "technicalRequirements": [
+        "Use AnomaPay / AnomaApp SDK for private gifting, recurring payments, shielded mini-apps, payroll, AI agent payments, or privacy onboarding.",
+        "Provisional criteria; open to technical builds, LLM-assisted projects, and non-code entries."
+      ],
+      "macOsArm64ZeroSpendFeasibility": {
+        "feasible": true,
+        "score": 7,
+        "toolchainAvailable": "High feasibility for UX/SDK wrapper, but prize split is undisclosed (pending) and criteria are provisional compared to Zama's 5-winner confirmed split and mature Foundry FHEVM protocol stack."
+      },
+      "evRank": 2,
+      "selected": false
+    },
+    {
+      "id": 2727,
+      "order": 6,
+      "name": "Flap — Privacy-Powered Token Launches",
+      "rewardName": "Flap — Privacy-Powered Token Launches",
+      "prizePoolUSD": 5000,
+      "payoutCurrency": "USD",
+      "prizeSplit": "Allocation pending",
+      "judgingCriteria": [
+        "Flap Pool Launch integration — Working integration with Flap Pool Launch.",
+        "Privacy design — Explain what the launch mechanism protects.",
+        "Originality and utility — Value added for issuers or participants.",
+        "Working prototype — End-to-end core launch flow."
+      ],
+      "technicalRequirements": [
+        "Integrate Flap Pool Launch v2 vault contracts with privacy technology."
+      ],
+      "macOsArm64ZeroSpendFeasibility": {
+        "feasible": true,
+        "score": 7,
+        "toolchainAvailable": "Foundry Solidity integration feasible, but half the prize pool ($5,000 vs $10,000)."
+      },
+      "evRank": 5,
+      "selected": false
+    },
+    {
+      "id": 2728,
+      "order": 7,
+      "name": "Four.meme — Private Moves, Public Memes",
+      "rewardName": "Four.meme — Private Moves, Public Memes",
+      "prizePoolUSD": 5000,
+      "payoutCurrency": "USD",
+      "prizeSplit": "1st: $3,000, 2nd: $2,000",
+      "judgingCriteria": [
+        "Privacy and threat model (30%)",
+        "Ecosystem fit for Four.meme and BNB Chain (25%)",
+        "Innovation (20%)",
+        "Execution, tests and security reasoning (15%)",
+        "User experience (10%)"
+      ],
+      "technicalRequirements": [
+        "Build privacy-powered mechanism for memecoins / Stock Meme / onchain assets on BNB Chain with OpenFour Hub/Boost path.",
+        "Explicitly allows clearly labelled simulations and synthetic/test assets; no mainnet deployment required."
+      ],
+      "macOsArm64ZeroSpendFeasibility": {
+        "feasible": true,
+        "score": 9,
+        "toolchainAvailable": "Very friendly to $0-spend local verification, but half the prize pool ($5,000, 2 winners vs Zama $10,000, 5 winners)."
+      },
+      "evRank": 4,
+      "selected": false
+    },
+    {
+      "id": 2729,
+      "order": 8,
+      "name": "Privacy Pools — Private Payments, Swaps, and Yield",
+      "rewardName": "Privacy Pools — Private Payments, Swaps, and Yield",
+      "prizePoolUSD": 2500,
+      "payoutCurrency": "USD",
+      "prizeSplit": "$2,500 USD total",
+      "judgingCriteria": [
+        "Real-world usefulness (30%)",
+        "Use of v2 features (25%)",
+        "User experience (20%)",
+        "Privacy design (15%)",
+        "Technical execution (10%)"
+      ],
+      "technicalRequirements": [
+        "Use Privacy Pools v2 TypeScript SDK for deposit, transfer, withdrawal, swap, or yield on BNB Chain mainnet or testnet."
+      ],
+      "macOsArm64ZeroSpendFeasibility": {
+        "feasible": true,
+        "score": 7,
+        "toolchainAvailable": "TypeScript SDK feasible, but 4x smaller prize pool ($2,500 vs $10,000)."
+      },
+      "evRank": 6,
+      "selected": false
+    },
+    {
+      "id": 2730,
+      "order": 9,
+      "name": "Hinkal — Private Transactions on BNB Chain",
+      "rewardName": "Hinkal — Private Transactions on BNB Chain",
+      "prizePoolUSD": 2500,
+      "payoutCurrency": "USD",
+      "prizeSplit": "$2,500 USD total",
+      "judgingCriteria": [
+        "Real-world usefulness",
+        "End-to-end integration on BNB Chain mainnet",
+        "Privacy design",
+        "Usability"
+      ],
+      "technicalRequirements": [
+        "Use Hinkal SDK, API, WaaS, or MCP to ship at least one end-to-end flow on BNB Chain MAINNET."
+      ],
+      "macOsArm64ZeroSpendFeasibility": {
+        "feasible": false,
+        "score": 3,
+        "toolchainAvailable": "Requires BNB Chain mainnet transaction execution (violates $0-spend requirement) and smallest prize pool ($2,500)."
+      },
+      "evRank": 7,
+      "selected": false
+    }
+  ]
+}

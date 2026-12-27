@@ -1,0 +1,14 @@
+# Foundry build artifacts & cache
+out/
+cache/
+broadcast/
+dependencies/
+
+# Environment & secrets (never commit keys)
+.env
+.env.*
+!.env.example
+
+# OS / editor noise
+.DS_Store
+*.swp
